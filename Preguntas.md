@@ -63,6 +63,14 @@ Muestran el error de Node.js al no encontrar el archivo src/servidor.js (por eje
 y el cierre o reinicio del contenedor según su política de reinicio.
 
 
+### 12. Numero del sha creado y digest en el apartado 7
+
+
+
+digest: sha256:771fff5272b943ffb418c438dad72a3639d9c755e95667b65336c96d409835eb
+
+
+
 
 
 

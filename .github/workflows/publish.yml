@@ -60,3 +60,32 @@ jobs:
           context: .
           push: true
           tags: ${{ steps.image.outputs.name }}:latest
+
+
+  sbom:
+    name: Generar SBOM
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generar inventario
+        run: npm run sbom
+
+      - name: Guardar SBOM
+        uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: dist/sbom.cdx.json
+          if-no-files-found: error
