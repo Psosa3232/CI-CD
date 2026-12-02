@@ -98,6 +98,17 @@ jobs:
         if: always()
         run: docker compose down -v
 
+deploy:
+  needs: [quality, integration, e2e]
+  runs-on: ubuntu-latest
+  if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+  steps:
+    - name: Deploy to Render
+      env:
+        deploy_url: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+      run: curl "$RENDER_DEPLOY_HOOK_URL"
+
+
 
 
 

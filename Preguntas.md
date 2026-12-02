@@ -115,9 +115,9 @@ El archivo sbom.cdx.json contiene un inventario de los componentes y dependencia
 
 He identificado tres dependencias:
 
-- **Express:** versión 4.22.3.
-- **ESLint:** versión 8.57.1.
-- **Prettier:** versión 3.10.1.
+- Express: versión 4.22.3.
+- ESLint: versión 8.57.1.
+- Prettier: versión 3.10.1.
 
 Este inventario permite conocer qué dependencias utiliza el proyecto y qué versiones están instaladas, facilitando su seguimiento y la revisión de posibles vulnerabilidades.
 
