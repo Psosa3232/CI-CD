@@ -45,7 +45,24 @@ La rama feature/pages está mal configurada a propósito.
 
 
 
-### 9. 
+### 9. ¿La construcción de la imagen ha fallado?
+
+No
+
+
+### 10. ¿Qué paso del job ha fallado y por qué?
+
+Falla Esperar a la versión (node scripts/wait-for-version.js http://localhost:3000 "$GITHUB_SHA" 90).
+El contenedor arranca, intenta ejecutar node src/servidor.js, el proceso termina con error (MODULE_NOT_FOUND /
+código distinto de cero) y el servidor HTTP en el puerto 3000 nunca responde antes del tiempo límite de 90 segundos.
+
+
+### 11. ¿Qué dicen los logs de docker compose logs?
+
+Muestran el error de Node.js al no encontrar el archivo src/servidor.js (por ejemplo, Error: Cannot find module '/app/src/servidor.js')
+y el cierre o reinicio del contenedor según su política de reinicio.
+
+
 
 
 
