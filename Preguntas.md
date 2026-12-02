@@ -34,4 +34,23 @@ Porque normalmente utilizan mocks que simulan el repositorio y no ejecutan las c
 Cuando necesitamos comprobar integraciones reales, como consultas SQL o conexiones a bases de datos, evitando gastar tiempo y recursos
 si los tests rápidos ya han detectado errores.
 
+### 7. Aclaración
+
+La rama feature/pages está mal configurada a propósito.
+
+
+### 8. Si nos metemos en: https://psosa3232.github.io/CI-CD/api/, nos aprece:
+
+![Captura.png](Captura.png)
+
+
+
+### 9. 
+
+
+
+
+
+
+
 
