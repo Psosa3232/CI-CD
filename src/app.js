@@ -10,7 +10,7 @@ function createApp(repository) {
   app.get('/health', (req, res) =>
     res.json({
       status: 'ok',
-      service: 'tasks-api',
+      service: 'tasks-api-v2',
     }),
   );
 
