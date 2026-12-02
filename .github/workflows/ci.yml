@@ -71,11 +71,9 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
-      # Instalar dependencias
       - name: Install dependencies
         run: npm ci
 
-      # 4,5 y 6
       - name: Construir y arrancar
         env:
           GIT_SHA: ${{ github.sha }}
@@ -88,12 +86,10 @@ jobs:
           EXPECTED_SHA: ${{ github.sha }}
         run: npm run test:e2e
 
-      # Mostrar los logs del docker
       - name: Mostrar logs
         if: failure()
         run: docker compose logs
 
-      #Apagar y borrar
       - name: Apagar y borrar
         if: always()
         run: docker compose down -v
