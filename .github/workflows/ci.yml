@@ -105,7 +105,7 @@ jobs:
     steps:
       - name: Deploy to Render
         env:
-          deploy_url: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
         run: curl "$RENDER_DEPLOY_HOOK_URL"
 
 
