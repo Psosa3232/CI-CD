@@ -70,6 +70,59 @@ y el cierre o reinicio del contenedor según su política de reinicio.
 digest: sha256:771fff5272b943ffb418c438dad72a3639d9c755e95667b65336c96d409835eb
 
 
+### 13. tres dependencias e identifica su nombre y versión en sbom.cdx.json
+
+```java
+"dependencies": [
+{
+"ref": "tasks-api-cicd@1.0.0",
+"dependsOn": [
+"tasks-api-cicd@1.0.0|@cyclonedx/cyclonedx-npm@4.2.1",
+"tasks-api-cicd@1.0.0|@redocly/cli@1.34.24",
+"tasks-api-cicd@1.0.0|@testcontainers/postgresql@10.28.0",
+"tasks-api-cicd@1.0.0|c8@10.1.3",
+"tasks-api-cicd@1.0.0|eslint@8.57.1",
+"tasks-api-cicd@1.0.0|express@4.22.3",
+"tasks-api-cicd@1.0.0|mkdirp@3.0.1",
+"tasks-api-cicd@1.0.0|pg@8.23.1",
+"tasks-api-cicd@1.0.0|prettier@3.10.1"
+]
+},
+{
+"ref": "tasks-api-cicd@1.0.0|@cyclonedx/cyclonedx-npm@4.2.1",
+"dependsOn": [
+"tasks-api-cicd@1.0.0|@cyclonedx/cyclonedx-library@10.5.1",
+"tasks-api-cicd@1.0.0|ajv-formats-draft2019@1.6.1",
+"tasks-api-cicd@1.0.0|ajv-formats@3.0.1",
+"tasks-api-cicd@1.0.0|ajv@8.20.0",
+"tasks-api-cicd@1.0.0|commander@14.0.3",
+"tasks-api-cicd@1.0.0|libxmljs2@0.37.0",
+"tasks-api-cicd@1.0.0|normalize-package-data@8.0.0",
+"tasks-api-cicd@1.0.0|packageurl-js@2.0.1",
+"tasks-api-cicd@1.0.0|spdx-expression-parse@4.0.0",
+"tasks-api-cicd@1.0.0|xmlbuilder2@4.0.3"
+]
+},
+{
+"ref": "tasks-api-cicd@1.0.0|@testcontainers/postgresql@10.28.0",
+"dependsOn": [
+"tasks-api-cicd@1.0.0|testcontainers@10.28.0"
+]
+}
+```
+
+El archivo sbom.cdx.json contiene un inventario de los componentes y dependencias utilizados en el proyecto tasks-api-cicd.
+
+He identificado tres dependencias:
+
+- **Express:** versión 4.22.3.
+- **ESLint:** versión 8.57.1.
+- **Prettier:** versión 3.10.1.
+
+Este inventario permite conocer qué dependencias utiliza el proyecto y qué versiones están instaladas, facilitando su seguimiento y la revisión de posibles vulnerabilidades.
+
+
+
 
 
 
